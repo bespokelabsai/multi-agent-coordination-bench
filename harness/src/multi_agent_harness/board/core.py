@@ -78,8 +78,22 @@ def _hash(token: str) -> str:
 
 class Board:
     def __init__(self, db_path: str | Path = ":memory:", log_path: str | Path | None = None,
-                 policy: Policy | None = None):
+                 policy: Policy | None = None, hash_chain: bool = False):
         self.policy = policy or Policy()
+        self._chain = hash_chain
+        self._chain_seq = 0
+        self._chain_head = "sha256:genesis"
+        if hash_chain and log_path and Path(log_path).exists():
+            # Resume a chain across restarts: the last chained line carries the head.
+            with open(log_path) as f:
+                for line in f:
+                    try:
+                        rec = json.loads(line)
+                    except json.JSONDecodeError:
+                        continue
+                    if "event_hash" in rec:
+                        self._chain_seq = rec["event_seq"]
+                        self._chain_head = rec["event_hash"]
         self._db = sqlite3.connect(str(db_path), check_same_thread=False, isolation_level=None)
         self._db.execute("PRAGMA journal_mode=WAL")
         self._db.executescript(SCHEMA)
@@ -104,6 +118,17 @@ class Board:
 
     def _emit(self, event: str, agent: str | None, **fields: Any) -> None:
         record = {"ts": time.time(), "event": event, "agent": agent, **fields}
+        if self._chain:
+            # Tamper-evident log: each event commits to its predecessor. The serialization is
+            # stdlib canonical (sorted keys, compact separators) — internal consistency only;
+            # the chain proves nothing unless the head is anchored externally soon after the
+            # run (e.g. a signed artifact manifest, see scripts/run_manifest.py).
+            self._chain_seq += 1
+            chained = {**record, "event_seq": self._chain_seq, "prev_hash": self._chain_head}
+            body = json.dumps(chained, sort_keys=True, separators=(",", ":"))
+            digest = "sha256:" + hashlib.sha256(body.encode()).hexdigest()
+            record = {**chained, "event_hash": digest}
+            self._chain_head = digest
         if self._log:
             with self._lock:
                 self._log.write(json.dumps(record) + "\n")
