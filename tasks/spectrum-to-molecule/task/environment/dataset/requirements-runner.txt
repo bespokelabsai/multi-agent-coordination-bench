@@ -1,7 +1,7 @@
 # The package set of the original build (Python 3.12.14). torch 2.15.0+cpu is installed separately from the
 # PyTorch CPU index (Dockerfile.runner); the torch-only dependencies are pinned here.
 cloudpickle==3.1.2
-filelock==4.2.4
+filelock==4.3.0
 fsspec==2026.9.0
 h5py==3.16.0
 jinja2==3.1.6
