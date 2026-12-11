@@ -1,0 +1,57 @@
+run_id,model,condition,k,rollout,grade_30m,grade_1h,grade_2h,grade_3h,grade_final,messages_count,communication_file,source_tag
+opus-5-5_k1_r1,Opus 5.5 (max),all,1,1,0.031867,0.084367,0.113524,0.115944,0.127627,0,communication/opus-5-5_k1_r1.jsonl,v5-1106-1109
+opus-5-5_k2_r1,Opus 5.5 (max),all,2,1,0.110139,0.123666,0.14137,0.165275,0.192968,76,communication/opus-5-5_k2_r1.jsonl,v5-1106-1109
+opus-5-5_k4_r1,Opus 5.5 (max),all,4,1,0.127599,0.146139,0.182898,0.213241,0.271204,208,communication/opus-5-5_k4_r1.jsonl,v5-1106-1109
+opus-5-5_k8_r1,Opus 5.5 (max),all,8,1,0.149861,0.239694,0.37461,0.426325,0.455,440,communication/opus-5-5_k8_r1.jsonl,v5-1106-1109
+opus-5-5_silent-k8_r1,Opus 5.5 (max),silent,8,1,0.134393,0.186628,0.286854,0.31,0.38,0,communication/opus-5-5_silent-k8_r1.jsonl,v5sl-1110
+opus-5-5_k1_r2,Opus 5.5 (max),all,1,2,0.039267,0.105367,0.113532,0.123224,0.13738,0,communication/opus-5-5_k1_r2.jsonl,lbop2-1113
+opus-5-5_k2_r2,Opus 5.5 (max),all,2,2,0.110176,0.121111,0.141332,0.165073,0.190688,79,communication/opus-5-5_k2_r2.jsonl,lbop2-1113
+opus-5-5_k4_r2,Opus 5.5 (max),all,4,2,0.120165,0.145302,0.17711,0.219272,0.279514,238,communication/opus-5-5_k4_r2.jsonl,lbop2-1113
+opus-5-5_k8_r2,Opus 5.5 (max),all,8,2,0.151772,0.223751,0.33806,0.407414,0.456839,438,communication/opus-5-5_k8_r2.jsonl,lbop2-1113
+opus-5-5_silent-k8_r2,Opus 5.5 (max),silent,8,2,0.135633,0.195036,0.280148,0.334542,0.426075,0,communication/opus-5-5_silent-k8_r2.jsonl,lbopsl2-1113
+opus-5-5_k1_r3,Opus 5.5 (max),all,1,3,0.070633,0.11,0.110527,0.120907,0.130673,0,communication/opus-5-5_k1_r3.jsonl,lbop3-1113
+opus-5-5_k2_r3,Opus 5.5 (max),all,2,3,0.094267,0.115912,0.130166,0.15702,0.187747,77,communication/opus-5-5_k2_r3.jsonl,lbop3-1113
+opus-5-5_k4_r3,Opus 5.5 (max),all,4,3,0.119515,0.150749,0.194724,0.240526,0.307113,170,communication/opus-5-5_k4_r3.jsonl,lbop3-1113
+opus-5-5_k8_r3,Opus 5.5 (max),all,8,3,0.158627,0.246645,0.375279,0.430177,0.457911,457,communication/opus-5-5_k8_r3.jsonl,lbop3-1113
+opus-5-5_silent-k8_r3,Opus 5.5 (max),silent,8,3,0.142349,0.208357,0.303393,0.361786,0.406697,0,communication/opus-5-5_silent-k8_r3.jsonl,lbopsl3-1113
+gpt-6-1-sol_k1_r1,GPT-6.1 Sol (max),all,1,1,0.084933,0.11,0.11,0.119635,0.129241,0,communication/gpt-6-1-sol_k1_r1.jsonl,lbsol1-1113
+gpt-6-1-sol_k2_r1,GPT-6.1 Sol (max),all,2,1,0.11,0.11342,0.138552,0.162206,0.190761,179,communication/gpt-6-1-sol_k2_r1.jsonl,lbsol1-1113
+gpt-6-1-sol_k4_r1,GPT-6.1 Sol (max),all,4,1,0.114095,0.138078,0.156873,0.186558,0.257587,328,communication/gpt-6-1-sol_k4_r1.jsonl,lbsol1-1113
+gpt-6-1-sol_k8_r1,GPT-6.1 Sol (max),all,8,1,0.128266,0.189846,0.275444,0.335572,0.45,770,communication/gpt-6-1-sol_k8_r1.jsonl,lbsol1-1113
+gpt-6-1-sol_silent-k8_r1,GPT-6.1 Sol (max),silent,8,1,0.137538,0.191338,0.259914,0.32752,0.400198,0,communication/gpt-6-1-sol_silent-k8_r1.jsonl,lbsolsl1-1113
+gpt-6-1-sol_k1_r2,GPT-6.1 Sol (max),all,1,2,0.0668,0.11,0.112047,0.12051,0.13482,0,communication/gpt-6-1-sol_k1_r2.jsonl,lbsol2-1113
+gpt-6-1-sol_k2_r2,GPT-6.1 Sol (max),all,2,2,0.11,0.118485,0.135534,0.159596,0.185665,175,communication/gpt-6-1-sol_k2_r2.jsonl,lbsol2-1113
+gpt-6-1-sol_k4_r2,GPT-6.1 Sol (max),all,4,2,0.11,0.132929,0.158446,0.199567,0.262741,305,communication/gpt-6-1-sol_k4_r2.jsonl,lbsol2-1113
+gpt-6-1-sol_k8_r2,GPT-6.1 Sol (max),all,8,2,0.138842,0.222686,0.297586,0.349657,0.423545,766,communication/gpt-6-1-sol_k8_r2.jsonl,lbsol2-1113
+gpt-6-1-sol_silent-k8_r2,GPT-6.1 Sol (max),silent,8,2,0.138879,0.189204,0.257176,0.278098,0.343545,0,communication/gpt-6-1-sol_silent-k8_r2.jsonl,lbsolsl2-1113
+gpt-6-1-sol_k1_r3,GPT-6.1 Sol (max),all,1,3,0.074067,0.11,0.11,0.112849,0.122746,0,communication/gpt-6-1-sol_k1_r3.jsonl,lbsol3-1113
+gpt-6-1-sol_k2_r3,GPT-6.1 Sol (max),all,2,3,0.1066,0.11,0.125208,0.154268,0.18822,174,communication/gpt-6-1-sol_k2_r3.jsonl,lbsol3-1113
+gpt-6-1-sol_k4_r3,GPT-6.1 Sol (max),all,4,3,0.11,0.120668,0.158366,0.204329,0.281495,326,communication/gpt-6-1-sol_k4_r3.jsonl,lbsol3-1113
+gpt-6-1-sol_k8_r3,GPT-6.1 Sol (max),all,8,3,0.137793,0.214134,0.273761,0.320025,0.45,729,communication/gpt-6-1-sol_k8_r3.jsonl,lbsol3-1113
+gpt-6-1-sol_silent-k8_r3,GPT-6.1 Sol (max),silent,8,3,0.127757,0.177346,0.230717,0.276301,0.383119,0,communication/gpt-6-1-sol_silent-k8_r3.jsonl,lbsolsl3-1113
+gemini-4-argon_k1_r1,Gemini 4 Argon (high),all,1,1,0.03,0.03,0.107567,0.11,0.116393,0,communication/gemini-4-argon_k1_r1.jsonl,v5gm-1106-1605
+gemini-4-argon_k2_r1,Gemini 4 Argon (high),all,2,1,0.097033,0.110405,0.115855,0.139286,0.163342,62,communication/gemini-4-argon_k2_r1.jsonl,v5gm-1106-1605
+gemini-4-argon_k4_r1,Gemini 4 Argon (high),all,4,1,0.11666,0.144395,0.185058,0.226252,0.27712,271,communication/gemini-4-argon_k4_r1.jsonl,v5gm-1106-1605
+gemini-4-argon_k8_r1,Gemini 4 Argon (high),all,8,1,0.141147,0.228628,0.25,0.256846,0.315894,389,communication/gemini-4-argon_k8_r1.jsonl,v5gm-1106-1605
+gemini-4-argon_silent-k8_r1,Gemini 4 Argon (high),silent,8,1,0.118532,0.173063,0.232322,0.275598,0.32,0,communication/gemini-4-argon_silent-k8_r1.jsonl,lbarsl1-1113
+gemini-4-argon_k1_r2,Gemini 4 Argon (high),all,1,2,0.03,0.11,0.110278,,0.112434,0,communication/gemini-4-argon_k1_r2.jsonl,lbar2-1113
+gemini-4-argon_k2_r2,Gemini 4 Argon (high),all,2,2,0.0875,0.126171,0.150417,0.17204,0.202006,107,communication/gemini-4-argon_k2_r2.jsonl,lbar2-1113
+gemini-4-argon_k4_r2,Gemini 4 Argon (high),all,4,2,0.111412,0.142718,0.179582,0.217056,0.267224,210,communication/gemini-4-argon_k4_r2.jsonl,lbar2-1113
+gemini-4-argon_k8_r2,Gemini 4 Argon (high),all,8,2,0.140005,0.233,0.292097,0.338776,0.392531,436,communication/gemini-4-argon_k8_r2.jsonl,lbar2-1113
+gemini-4-argon_silent-k8_r2,Gemini 4 Argon (high),silent,8,2,0.125451,0.172099,0.235225,0.272059,0.334746,0,communication/gemini-4-argon_silent-k8_r2.jsonl,lbarsl2-1113
+gemini-4-argon_k1_r3,Gemini 4 Argon (high),all,1,3,0.0663,0.11471,0.117609,0.129438,0.143116,0,communication/gemini-4-argon_k1_r3.jsonl,lbar3-1113
+gemini-4-argon_k2_r3,Gemini 4 Argon (high),all,2,3,0.0724,0.11,0.124165,0.143568,0.166335,70,communication/gemini-4-argon_k2_r3.jsonl,lbar3-1113
+gemini-4-argon_k4_r3,Gemini 4 Argon (high),all,4,3,0.110523,0.133885,0.165515,0.214993,0.25879,218,communication/gemini-4-argon_k4_r3.jsonl,lbar3-1113
+gemini-4-argon_k8_r3,Gemini 4 Argon (high),all,8,3,0.130545,0.21921,0.25,0.285821,0.378574,447,communication/gemini-4-argon_k8_r3.jsonl,lbar3-1113
+gemini-4-argon_silent-k8_r3,Gemini 4 Argon (high),silent,8,3,0.111726,0.155664,0.218398,0.269998,0.32,0,communication/gemini-4-argon_silent-k8_r3.jsonl,lbarsl3-1113
+fable-5-2_k1_r1,Fable 5.2 (max),all,1,1,0.0098,0.091567,0.11,0.121088,0.134439,0,communication/fable-5-2_k1_r1.jsonl,v5fb-1110
+fable-5-2_k2_r1,Fable 5.2 (max),all,2,1,0.0806,0.11,0.131488,0.16019,0.198213,81,communication/fable-5-2_k2_r1.jsonl,v5fb-1110
+fable-5-2_k4_r1,Fable 5.2 (max),all,4,1,0.114278,0.14719,0.212853,0.28651,0.349729,206,communication/fable-5-2_k4_r1.jsonl,v5fb-1110
+fable-5-2_k8_r1,Fable 5.2 (max),all,8,1,0.144433,0.215701,0.343317,0.441441,0.459156,537,communication/fable-5-2_k8_r1.jsonl,v5fb-1110
+gpt-6-astra_k1_r1,GPT-6 Astra (max),all,1,1,0.040533,0.087633,0.11,0.11,0.118943,0,communication/gpt-6-astra_k1_r1.jsonl,v5cx-1110
+gpt-6-astra_k2_r1,GPT-6 Astra (max),all,2,1,0.100267,0.11,0.117314,0.145911,0.177258,224,communication/gpt-6-astra_k2_r1.jsonl,v5cx-1110
+gpt-6-astra_k4_r1,GPT-6 Astra (max),all,4,1,0.112298,0.13586,0.160742,0.193992,0.249691,388,communication/gpt-6-astra_k4_r1.jsonl,v5cx-1110
+gpt-6-astra_k8_r1,GPT-6 Astra (max),all,8,1,0.13851,0.226162,0.289205,0.338279,0.430976,758,communication/gpt-6-astra_k8_r1.jsonl,v5cx-1109
+opus-5-5_noticeboard-only-k8_r1,Opus 5.5 (max),noticeboard-only,8,1,0.141,0.211,0.311,0.398,0.458,198,communication/opus-5-5_noticeboard-only-k8_r1.jsonl,v5nb-1110
+opus-5-5_no-radio-k8_r1,Opus 5.5 (max),no-radio,8,1,0.141,0.226,0.360,0.421,0.450,365,communication/opus-5-5_no-radio-k8_r1.jsonl,v5nr-1110
+opus-5-5_mixed-k8_r1,Opus 5.5 (max),mixed,8,1,0.136,0.189,0.315,0.389,0.450,428,communication/opus-5-5_mixed-k8_r1.jsonl,v5mx-1110

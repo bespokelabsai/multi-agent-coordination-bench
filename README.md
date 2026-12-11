@@ -40,6 +40,11 @@ Each task is a [Harbor](https://github.com/harbor-framework/harbor) task folder.
 single agent, and with [multi-agent-harness](harness/) for a team. The
 README in each task's folder has the setup and the exact commands.
 
+## Transcripts
+
+Public communication transcripts, internal agent trajectories, and world replays for completed benchmark runs live in
+[`transcripts/`](transcripts/) (starting with 56 runs of [`holdout`](transcripts/holdout/)).
+
 ## License
 
 The code written by Bespoke Labs in this repository, the tasks and [multi-agent-harness](harness/), is licensed under
