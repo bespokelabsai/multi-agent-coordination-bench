@@ -10,6 +10,8 @@ Config is all environment so a Harbor environment can start it with one command:
                      agent registers)
   BOARD_ALLOWED_HOSTS optional comma-separated Host values when not bound to localhost
   BOARD_RATE_PER_SEC, BOARD_RATE_BURST  per-agent token bucket (default 5/sec, burst 30; 0 = off)
+  BOARD_HASH_CHAIN  when truthy, every logged event carries event_seq/prev_hash/event_hash —
+                    a tamper-evident chain whose head scripts/run_manifest.py anchors
 
 At startup the board logs a `config` event naming the policy and plugin files in force.
 `multi-agent-harness-board --check` only loads BOARD_POLICY and BOARD_PLUGINS, and exits non-zero if either fails.
@@ -207,7 +209,8 @@ def build_app(board: Board | None = None, admin_token: str | None = None, host: 
             if os.environ.get(var):
                 setattr(policy, attr, float(os.environ[var]))
         board = Board(os.environ.get("BOARD_DB", "board.sqlite"),
-                      os.environ.get("BOARD_LOG", "board-events.jsonl"), policy)
+                      os.environ.get("BOARD_LOG", "board-events.jsonl"), policy,
+                      hash_chain=os.environ.get("BOARD_HASH_CHAIN", "").lower() in ("1", "true", "yes"))
     mcp = build_mcp(board)
     api = build_api(board, admin_token)
     plugins = [p.strip() for p in plugins] if plugins is not None else _env_plugins()
